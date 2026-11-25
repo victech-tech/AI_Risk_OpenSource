@@ -1,6 +1,8 @@
 # AI Exposure Scanner
 
-A free, open-source Windows program that lists which AI tools, remote access tools and monitoring tools on your PC could see or control it. It makes a report file that you can read yourself, then drop onto the AI Exposure Checker website, which explains the results in plain English **inside your browser**. Nothing is uploaded.
+**Website: [aiexposurechecker.com](https://aiexposurechecker.com)**: run the free self-check, read your scanner report, or get the scanner from the Microsoft Store.
+
+A free, open-source Windows program that lists which AI tools, remote access tools and monitoring tools on your PC could see or control it. It makes a report file that you can read yourself, then drop onto the [AI Exposure Checker website](https://aiexposurechecker.com/report/), which explains the results in plain English **inside your browser**. Nothing is uploaded.
 
 - **Read-only.** It never changes, deletes or installs anything.
 - **No internet.** The scanner makes no network connections at all.
